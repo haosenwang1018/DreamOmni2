@@ -25,7 +25,7 @@ try:
     patch_npu_record_stream()
     patch_npu_diffusers_get_1d_rotary_pos_embed()
     USE_NPU = True
-except:
+except Exception:
     USE_NPU = False
 from dreamomni2.pipeline_dreamomni2 import DreamOmni2Pipeline
 from diffusers.utils import load_image

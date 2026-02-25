@@ -56,7 +56,7 @@ def get_module_to_ignore_mixed_precision():
             torch.nn.LayerNorm,
             FusedLayerNorm,
         ]
-    except:
+    except Exception:
         return [
             torch.nn.GroupNorm,
             torch.nn.modules.batchnorm._BatchNorm,
